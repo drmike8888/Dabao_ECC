@@ -5,7 +5,7 @@ This is a fork of Dabao-sdk by armstrongsubero (visit Discord Baochip/c-side cha
 
 You also will need to get https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack and place it in the Dabao_ECC directory because this is the cross compiler.
 
-At the top level of the Dabao_ECC directory, use ```./bao.sh build base_ptest``` to compile and link the example test program.  Download the code to the Dabao chip using ```./bao.sh flash /dev/ttyACM0 base_ptest``` (or what ever the correct USB port is on your machine)
+At the top level of the Dabao_ECC directory, use ```./bao.sh build base_ptest``` to compile and link the example test program.  Download the code to the Dabao chip using ```./bao.sh flash /dev/ttyACM0 base_ptest``` (or what ever the correct USB port is on your machine).
 
 This test includes prime order curves in the files base_protocols/ecc_prime_*_curve.dabao.  These were created using software from [Elliptic Curve Cryptography for Developers chapter 6](https://github.com/drmike8888/Elliptic-curve-pairings/tree/main/Chapter6) and then converted to the BIGNUM format used in the code with program basetodabao2.c.  
 
