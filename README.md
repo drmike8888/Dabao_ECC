@@ -28,4 +28,5 @@ level      process               time
            Diffie-Helmann        5.3 sec
            MQV                   8.2 sec
            ECDSA sign            5.4 sec
-           ECDSA verify         10.8 sec```
+           ECDSA verify         10.8 sec
+```
