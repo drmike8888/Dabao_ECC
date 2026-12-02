@@ -14,18 +14,18 @@ The "my side" private key for the test was just "test", and the "other side" key
 level      process               time
 128        key generation        2.2 sec
            Diffie-Helmann        2.2 sec
-       	   MQV                   3.4 sec
-	         ECDSA sign            2.2 sec
-	         ECDSA verify          4.6 sec
+           MQV                   3.4 sec
+           ECDSA sign            2.2 sec
+           ECDSA verify          4.6 sec
 
 192	       key generation        3.5 sec
            Diffie-Helmann        3.5 sec
-	         MQV                   5.4 sec
-	         ECDSA sign            3.5 sec
-	         ECDSA verify          7.1 sec
+           MQV                   5.4 sec
+           ECDSA sign            3.5 sec
+           ECDSA verify          7.1 sec
 	   
 256	       key generation        5.3 sec
            Diffie-Helmann        5.3 sec
-	         MQV                   8.2 sec
-	         ECDSA sign            5.4 sec
-	         ECDSA verify         10.8 sec```
+           MQV                   8.2 sec
+           ECDSA sign            5.4 sec
+           ECDSA verify         10.8 sec```
