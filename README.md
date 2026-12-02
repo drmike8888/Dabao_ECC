@@ -10,7 +10,7 @@ At the top level of the Dabao_ECC directory, use ```./bao.sh build base_ptest```
 This test includes prime order curves in the files base_protocols/ecc_prime_*_curve.dabao.  These were created using software from [Elliptic Curve Cryptography for Developers chapter 6](https://github.com/drmike8888/Elliptic-curve-pairings/tree/main/Chapter6) and then converted to the BIGNUM format used in the code with program basetodabao2.c.  
 
 The "my side" private key for the test was just "test", and the "other side" key was "xtest".  Running on the dabao chip I found these timings:
-Summary:
+```Summary:
 level      process               time
 128        key generation        2.2 sec
            Diffie-Helmann        2.2 sec
@@ -28,4 +28,4 @@ level      process               time
            Diffie-Helmann        5.3 sec
 	         MQV                   8.2 sec
 	         ECDSA sign            5.4 sec
-	         ECDSA verify         10.8 sec
+	         ECDSA verify         10.8 sec```
