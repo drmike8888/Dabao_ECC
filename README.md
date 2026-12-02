@@ -1,7 +1,7 @@
 # Dabao_ECC
 Elliptic curve cryptographic routines for Dabao_sdk bare metal.  Includes prime order curves for 128, 192 and 256 bit security levels with 8 curves at each level.  Key generation, Diffie-Hellman, MQV and ECDSA using Dabao hardware PKE and ALU sections for math and SHA3 hash function.
 
-This is a fork of Dabao-sdk by armstrongsubero (visit Discord Baochip/c-side channel). A few changes are in the src directory including keeping a 1 M baud UART for boot and communications.  See https://github.com/ArmstrongSubero/dabao-sdk for more details. To really understand what is happening I strongly advise getting [The Dabao Book](https://payhip.com/b/EwSZv)
+This is a fork of Dabao-sdk by armstrongsubero (visit Discord Baochip/c-side channel). A few changes are in the src directory including keeping a 1 M baud UART for boot and communications.  See https://github.com/ArmstrongSubero/dabao-sdk for more details. To really understand what is happening I strongly advise getting [The Dabao Book](https://payhip.com/b/EwSZv).
 
 You also will need to get https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack and place it in the Dabao_ECC directory because this is the cross compiler.
 
