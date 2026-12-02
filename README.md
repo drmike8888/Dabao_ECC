@@ -18,13 +18,13 @@ level      process               time
            ECDSA sign            2.2 sec
            ECDSA verify          4.6 sec
 
-192	       key generation        3.5 sec
+192	   key generation        3.5 sec
            Diffie-Helmann        3.5 sec
            MQV                   5.4 sec
            ECDSA sign            3.5 sec
            ECDSA verify          7.1 sec
 	   
-256	       key generation        5.3 sec
+256	   key generation        5.3 sec
            Diffie-Helmann        5.3 sec
            MQV                   8.2 sec
            ECDSA sign            5.4 sec
