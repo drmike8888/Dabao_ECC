@@ -61,15 +61,44 @@ void point_printf(char *str, POINT P)
     numstrg[i] = 0;
   hex2bcd(bcd, P.x.v);
   bcd2ascii(numstrg, bcd);
-  mini_printf("(%s ", numstrg);
-  mini_printf(",\r\n");
+  if(P.x.numbit < 300)
+    mini_printf("(%s ", numstrg);
+  else
+  {
+    mini_printf("(");
+    i = 0;
+    while((i < 100) && numstrg[i])
+    {
+      mini_printf("%c", numstrg[i]);
+      i++;
+    }
+    if(numstrg[i])
+      mini_printf("\r\n%s,\r\n", &numstrg[i]);
+    else
+      mini_printf(",\r\n");
+  }
+
   for(i=P.y.len; i<BIGNUMSZ; i++)    // clear upper bits - not really needed?
     P.y.v[i] = 0;
   for(i=0; i<MAXWORD*8; i++)
     numstrg[i] = 0;
   hex2bcd(bcd, P.y.v);
   bcd2ascii(numstrg, bcd);
-  mini_printf("%s)\r\n", numstrg);
+  if(P.y.numbit < 300)
+    mini_printf("%s)\r\n", numstrg);
+  else
+  {
+    i = 0;
+    while((i < 100) && numstrg[i])
+    {
+      mini_printf("%c", numstrg[i]);
+      i++;
+    }
+    if(numstrg[i])
+      mini_printf("\r\n%s)\r\n", &numstrg[i]);
+    else
+      mini_printf(")\r\n");
+  }
 }
 
 /*  compute RHS of elliptic curve equation
